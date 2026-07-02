@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Muhammad Saud Khan — Android App Portfolio</title>
+<meta name="description" content="Project Manager overseeing 17 Android apps across 5 publishing studios — translation, AI tools, and consumer utilities live on Google Play." />
+
+<meta property="og:title" content="Muhammad Saud Khan — Android App Portfolio" />
+<meta property="og:description" content="17 Android apps shipped and managed across 5 studios." />
+<meta property="og:type" content="website" />
+
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+
+<header class="topbar">
+  <div class="wrap topbar-row">
+    <span class="mark">MSK<span class="mark-dot">/</span>portfolio</span>
+    <nav class="topnav">
+      <a href="#work">Work</a>
+      <a href="#studios">Studios</a>
+      <a href="#contact" class="topnav-cta">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero wrap">
+    <p class="eyebrow">Project Manager — Android Apps</p>
+    <h1 class="hero-title">
+      I plan, ship, and keep<br>
+      <span class="hero-accent">17 live Android apps</span><br>
+      moving across 5 studios.
+    </h1>
+    <p class="hero-sub">
+      Muhammad Saud Khan manages consumer Android products from scope through
+      Google Play release — translation tools, AI utilities, and everyday apps
+      used by people across the world. Every tile below is a shipped, installable app.
+    </p>
+
+    <div class="stat-row" id="statRow">
+      <div class="stat">
+        <span class="stat-num" data-count="17">0</span>
+        <span class="stat-label">Apps live</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num" data-count="5">0</span>
+        <span class="stat-label">Publishing studios</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num" data-count="5">0</span>
+        <span class="stat-label">Product categories</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num-static">2M+</span>
+        <span class="stat-label">Confirmed installs*</span>
+      </div>
+    </div>
+    <p class="stat-footnote">*Sum of publicly listed install tiers for verified apps only.</p>
+  </section>
+
+  <!-- WORK -->
+  <section class="work wrap" id="work">
+    <div class="work-head">
+      <h2>Shipped apps</h2>
+      <p>Filter by what the app does. Every card opens the live Google Play listing.</p>
+    </div>
+
+    <div class="chips" id="chips" role="tablist" aria-label="Filter apps by category"></div>
+
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <!-- STUDIOS -->
+  <section class="studios wrap" id="studios">
+    <div class="work-head">
+      <h2>Studios &amp; publishers</h2>
+      <p>Each studio is a distinct Google Play developer account with its own catalogue.</p>
+    </div>
+    <div class="studio-list" id="studioList"></div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact wrap" id="contact">
+    <h2>Bringing the next app to release.</h2>
+    <p>Open to Project Manager roles across Android app and game studios.</p>
+    <div class="contact-links">
+      <a href="mailto:raosaud786@gmail.com" class="btn-primary">raosaud786@gmail.com</a>
+      <a href="tel:+923044889655" class="btn-ghost">+92-304-4889655</a>
+    </div>
+    <p class="contact-loc">Multan, Pakistan</p>
+  </section>
+
+</main>
+
+<footer class="footer wrap">
+  <span>Muhammad Saud Khan — Project Manager, Android Apps</span>
+  <span class="footer-note">Built as a live portfolio · data pulled from Google Play</span>
+</footer>
+
+<script src="data.js"></script>
+<script src="icons.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
